@@ -1,0 +1,19 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Raw/intermediate large CSV datasets (keep repo lightweight)
+data/raw/*.csv
+data/processed/*.csv
+*.tmp
+*.log
+
+# Keep deliverables tracked:
+!excel/Retail_Price_Elasticity_Simulator.xlsx
+!assets/readout_snapshot.json
+!images/*.png
