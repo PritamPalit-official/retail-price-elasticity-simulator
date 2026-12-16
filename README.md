@@ -1,5 +1,7 @@
 # Retail Price Elasticity, Cross-Cannibalization & Margin Simulator (Dunnhumby)
 
+**Live Streamlit App:** [https://pritampalit-official-retail-price-elasticity-simulat-app-r3pcl9.streamlit.app/](https://pritampalit-official-retail-price-elasticity-simulat-app-r3pcl9.streamlit.app/)
+
 End-to-end retail pricing analytics, econometric demand estimation, cross-category cannibalization modeling, and live-formula financial workbook generator built on **Dunnhumby Complete Journey** basket mechanics.
 
 ![Elasticity Forest Plot](images/elasticity_forest_plot.png)
